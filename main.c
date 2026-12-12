@@ -5,7 +5,7 @@ int main()
 {
     int choice;
     int amount;
-
+    printf("\nWelcome to Feature Branch");
     printf("===== VENDING MACHINE =====\n");
     printf("1. Tea       - Rs.10\n");
     printf("2. Coffee    - Rs.20\n");
@@ -17,7 +17,7 @@ int main()
 
     printf("Enter your amount: ");
     scanf("%d", &amount);
-
+    
     switch(choice)
     {
         case 1:
